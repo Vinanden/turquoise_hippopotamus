@@ -1,0 +1,17 @@
+---
+title: "penguins"
+format: html
+editor: visual
+---
+
+```{r}
+# Generating some random data
+x <- 1:10
+y <- rnorm(10)
+
+plot(x, y,
+     pch = 19,
+     col = "steelblue",
+     main = "Simple plot without a dataset")
+```
+
